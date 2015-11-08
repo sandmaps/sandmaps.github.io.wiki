@@ -11,5 +11,7 @@ sandmaps は gsimaps の存在を前提として、遊びやすいようにな�
 as always. Organization メンバーは節操ない程度にどんどん増やしてください。基本的に個人の資格で活動してください。
 ## don't be evil. do the right thing
 データの使い方とか、ライセンスの尊重とかはレゲエミュージシャン程度に正義を尊重してください。
+## laziness, impatience, hubris
+[怠惰、短気、傲慢](http://c2.com/cgi/wiki?LazinessImpatienceHubris)を尊重してください。タブの統一のPull Requestとか歓迎です。（2スペースタブでいきませんか。）
 ## fitter, happier, more productive, comfortable
 常に改善を追及してください。
