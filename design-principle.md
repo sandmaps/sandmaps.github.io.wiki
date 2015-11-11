@@ -15,3 +15,5 @@ as always. Organization メンバーは節操ない程度にどんどん増や�
 [怠惰、短気、傲慢](http://c2.com/cgi/wiki?LazinessImpatienceHubris)を尊重してください。タブの統一のPull Requestとか歓迎です。（2スペースタブでいきませんか。）
 ## fitter, happier, more productive, comfortable
 常に改善を追及してください。
+## YAGNI (sandmaps is a showcase)
+sandmaps はデータのショーケースであり課題解決のためのアプリではありません。[YAGNI](https://ja.wikipedia.org/wiki/YAGNI) と思うものは勇気を持って削除していきます。シンプルで高速なショーケースが世の中に一つは必要であり、sandmaps はそれを目指します。
