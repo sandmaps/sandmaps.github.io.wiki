@@ -17,3 +17,5 @@ as always. Organization メンバーは節操ない程度にどんどん増や�
 常に改善を追及してください。
 ## YAGNI (sandmaps is a showcase)
 sandmaps はデータのショーケースであり課題解決のためのアプリではありません。[YAGNI](https://ja.wikipedia.org/wiki/YAGNI) と思うものは勇気を持って削除していきます。シンプルで高速なショーケースが世の中に一つは必要であり、sandmaps はそれを目指します。
+## always live on the edge
+シンプル化と引き換えに、常に最新の技術への追従を追求します。jQuery 脱却や Leaflet 1.0 対応は、sandmaps の使命に含まれます。
